@@ -453,15 +453,6 @@ const App = () => {
           <Hero />
           <Projects />
           <Experience />
-
-          <footer className="py-12 mt-8 flex justify-center items-center">
-            <button
-              className="text-base font-normal text-charcoal/70 hover:text-charcoal transition-colors"
-              onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-            >
-              Back to top ↑
-            </button>
-          </footer>
         </main>
       </div>
     </ClickSpark>
